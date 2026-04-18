@@ -1,1 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
+body{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f172a;
+  color: #f1f5f9;
+}
+router-outlet{
+  padding: 20px;
+}
+html{
+  scroll-behavior: smooth;
+}
