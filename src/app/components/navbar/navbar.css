@@ -1,0 +1,33 @@
+body{
+  margin-left: 0px;
+}
+
+
+
+nav{
+  display:flex;
+  gap: 20px;
+  color: white;
+  padding: 15px 30px;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+.links{
+display: flex;
+gap: 20px;
+}
+
+
+a{
+color: white;
+text-decoration: none;
+transition: 0.4s;
+}
+a:hower{
+color:#38bdf8;
+}

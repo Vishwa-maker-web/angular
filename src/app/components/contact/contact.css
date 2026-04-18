@@ -1,0 +1,31 @@
+input, textarea{
+  width: 260px;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: none;
+  max-width: 400px;
+}
+
+.send-button{
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #38bdf8;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+
+}
+.contact-container{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+
+}
+textarea{
+  grid-column: span 2;
+  height: 100px;
+ 
+
+}

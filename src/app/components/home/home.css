@@ -1,0 +1,29 @@
+.hero{
+  text-align: center;
+  margin-top: 100px;
+}
+.hero h1{
+  font-size: 40px;
+}
+.hero span{
+  
+color: #38bdf8;
+}
+.buttons{
+  margin-top: 20px;
+}
+.outline{
+  background: transparent;
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+}
+button:hower{
+  background: rgb(167, 167, 174);
+}
+button{
+  padding: 10px 30px;
+  background: black;
+  color:white;
+  border: none;
+  cursor: pointer;
+}
